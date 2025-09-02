@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* StudySpark E-Learning Design System - All colors, gradients, fonts, animations */
+
+@layer base {
+  :root {
+    /* Core Learning Palette */
+    --background: 240 10% 98%;
+    --foreground: 224 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 15% 15%;
+
+    /* Primary Learning Blue-Purple Gradient System */
+    --primary: 250 75% 60%;
+    --primary-light: 250 85% 70%;
+    --primary-dark: 250 65% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary Warm Learning Tones */
+    --secondary: 240 15% 96%;
+    --secondary-foreground: 224 20% 25%;
+
+    /* Muted Learning Environment */
+    --muted: 240 10% 95%;
+    --muted-foreground: 224 10% 50%;
+
+    /* Achievement & Success Colors */
+    --accent: 142 76% 65%;
+    --accent-foreground: 0 0% 100%;
+    --success: 142 76% 65%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning & Progress States */
+    --warning: 38 92% 65%;
+    --warning-foreground: 0 0% 100%;
+    --progress: 250 75% 60%;
+    --progress-background: 240 15% 92%;
+
+    /* Error & Overdue States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Interactive Elements */
+    --border: 240 15% 88%;
+    --input: 240 15% 92%;
+    --ring: 250 75% 60%;
+
+    /* Learning Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(250 75% 60%), hsl(260 85% 70%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 65%), hsl(152 76% 55%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 65%), hsl(45 92% 60%));
+    --gradient-background: linear-gradient(180deg, hsl(240 10% 98%), hsl(240 15% 96%));
+    
+    /* Achievement Gradients */
+    --gradient-achievement: linear-gradient(135deg, hsl(38 92% 65%), hsl(250 75% 60%));
+    --gradient-streak: linear-gradient(135deg, hsl(142 76% 65%), hsl(38 92% 65%));
+
+    /* Shadows & Depth */
+    --shadow-card: 0 4px 20px -2px hsl(250 75% 60% / 0.1);
+    --shadow-hover: 0 8px 30px -4px hsl(250 75% 60% / 0.2);
+    --shadow-achievement: 0 0 40px hsl(38 92% 65% / 0.4);
+
+    /* Animation Curves */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark Learning Environment */
+    --background: 224 25% 8%;
+    --foreground: 240 15% 95%;
+
+    --card: 224 20% 10%;
+    --card-foreground: 240 15% 95%;
+
+    --popover: 224 20% 10%;
+    --popover-foreground: 240 15% 95%;
+
+    /* Dark Mode Primary */
+    --primary: 250 85% 70%;
+    --primary-light: 250 90% 80%;
+    --primary-dark: 250 75% 60%;
+    --primary-foreground: 224 25% 8%;
+
+    /* Dark Secondary */
+    --secondary: 224 15% 15%;
+    --secondary-foreground: 240 15% 90%;
+
+    /* Dark Muted */
+    --muted: 224 15% 12%;
+    --muted-foreground: 240 10% 65%;
+
+    /* Dark Achievement Colors */
+    --accent: 142 60% 55%;
+    --accent-foreground: 224 25% 8%;
+    --success: 142 60% 55%;
+    --success-foreground: 224 25% 8%;
+
+    /* Dark Warning & Progress */
+    --warning: 38 80% 60%;
+    --warning-foreground: 224 25% 8%;
+    --progress: 250 85% 70%;
+    --progress-background: 224 15% 15%;
+
+    /* Dark Destructive */
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 240 15% 95%;
+
+    /* Dark Interactive */
+    --border: 224 15% 18%;
+    --input: 224 15% 15%;
+    --ring: 250 85% 70%;
+
+    --sidebar-background: 224 20% 10%;
+    --sidebar-foreground: 240 15% 90%;
+    --sidebar-primary: 250 85% 70%;
+    --sidebar-primary-foreground: 224 25% 8%;
+    --sidebar-accent: 224 15% 15%;
+    --sidebar-accent-foreground: 240 15% 90%;
+    --sidebar-border: 224 15% 18%;
+    --sidebar-ring: 250 85% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
